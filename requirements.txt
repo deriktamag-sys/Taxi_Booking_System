@@ -1,0 +1,4 @@
+# Taxi Booking System dependencies
+mysql-connector-python>=8.0
+bcrypt>=4.0
+Pillow>=10.0
